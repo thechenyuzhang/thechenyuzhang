@@ -1,6 +1,6 @@
 # Chenyu Zhang
 
-Chenyu Zhang is an AI researcher, software engineer, and educator. He studies how AI systems interpret human behavior and how people can steer them. He founded [GlowingStar](https://glowingstar.ai/), where he built an AI tutor that adapted its feedback to students’ emotional cues.
+Chenyu Zhang is an AI researcher, software engineer, and educator. He studies how AI systems interpret human behavior and how people can steer them.
 
 At the MIT Media Lab, Chenyu studied how learners’ emotions changed during AI tutoring. In a [study of 261 undergraduates](https://arxiv.org/html/2510.13862v1#S2.SS1) with Sharifa Alghowinem and Cynthia Breazeal, he used language models to estimate emotions across 16,986 conversational turns.
 
